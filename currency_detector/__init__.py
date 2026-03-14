@@ -1,0 +1,2 @@
+"""Fake currency detection package."""
+
